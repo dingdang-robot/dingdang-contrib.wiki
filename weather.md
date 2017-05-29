@@ -14,6 +14,6 @@
 # 使用心知天气的接口
 # https://www.seniverse.com/
 weather:
-    key: 'etxzx9abupxplhic' # 心知天气 API Key
+    key: 'et9zx9abtoxplhic' # 心知天气 API Key
     location: '深圳'
 ```
