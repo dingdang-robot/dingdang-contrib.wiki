@@ -4,3 +4,4 @@ Welcome to the dingdang-contrib wiki!
 - [Weather](weather) 天气查询插件
 - [SpeakIP](SpeakIP) 播报主机IP地址
 - [Reboot](Reboot) 重新启动操作系统（root用户）
+- [WebServer](WebServer) 启动HTTP服务器
