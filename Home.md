@@ -2,6 +2,7 @@ Welcome to the dingdang-contrib wiki!
 
 - [NetEaseMusic](neteasemusic) 网易云音乐播放插件
 - [Weather](weather) 天气查询插件
-- [SpeakIP](SpeakIP) 播报主机IP地址
+- [SpeakIP](SpeakIP) 播报主机IP地址插件
 - [Reboot](Reboot) 重新启动操作系统（root用户）
-- [WebServer](WebServer) 启动HTTP服务器
+- [WebServer](WebServer) 启动HTTP服务器插件
+- [SendMessage](SendMessage) 向微信好友发消息插件
