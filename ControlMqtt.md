@@ -1,5 +1,6 @@
 通过Mqtt协议与其他开发板通讯传递数据。<br>
-注：目前处于开发阶段，难免会有一些BUG，以后功能还会慢慢加。
+注：目前处于开发阶段，难免会有一些BUG，以后功能还会慢慢加。<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;需要paho-mqtt的支持
 
 交互实例1：<br>
 &nbsp;&nbsp;&nbsp;&nbsp;-用户：环境温度<br>
