@@ -3,13 +3,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;需要paho-mqtt的支持
 
 交互实例1：<br>
-&nbsp;&nbsp;&nbsp;&nbsp;-用户：环境温度<br>
-&nbsp;&nbsp;&nbsp;&nbsp;-叮当：已经接收到指令<br>
-&nbsp;&nbsp;&nbsp;&nbsp;-叮当：当前环境温度26℃
+&nbsp;&nbsp;&nbsp;&nbsp;- 用户：环境温度<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- 叮当：已经接收到指令<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- 叮当：当前环境温度26℃
 
 交互示例2（RaspberryPi & Arduino）<br>
-&nbsp;&nbsp;&nbsp;&nbsp;-用户：浇水<br>
-&nbsp;&nbsp;&nbsp;&nbsp;-叮当：已经接收到指令<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- 用户：浇水<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- 叮当：已经接收到指令<br>
 然后此时Arduino浇水，为了防止浇水过量或不足，浇水量为开发者在Arduino中设定的根据当前土壤湿度确定的浇水范围
 
 配置：<br>
