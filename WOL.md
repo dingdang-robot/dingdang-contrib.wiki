@@ -25,6 +25,6 @@ wol:
 - 如何查看局域网广播地址？
   - 若网段为192.168.1.1-192.168.1.255，则广播地址为192.168.1.255(即当前子网的最后一个IP地址)
 - 如何查看电脑IP&MAC地址？
-  - 参照[这里](http://www.iplaysoft.com/wol.html)
+  - 参照[这里](http://www.iplaysoft.com/wol.html)，MAC地址应使用XX:XX:XX:XX:XX:XX或XX-XX-XX-XX-XX-XX格式
 - 为什么提示启动成功却并未启动？
   - 电脑需支持网络唤醒并进行[设置](http://www.iplaysoft.com/wol.html)，若确认支持且已设置，请尝试重新安装网卡驱动
