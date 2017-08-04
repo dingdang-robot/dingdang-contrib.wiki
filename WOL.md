@@ -2,6 +2,8 @@
 
 电脑需事先设置WOL，具体流程可参照[这里](http://www.iplaysoft.com/wol.html)
 
+参考项目：[Python WOL/WakeOnLan/网络唤醒数据包发送工具](http://iplayit.blog.51cto.com/7753603/1576048)
+
 ## 交互示例
 
 - 用户：打开电脑
