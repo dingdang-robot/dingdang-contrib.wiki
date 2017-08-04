@@ -6,4 +6,5 @@ Welcome to the dingdang-contrib wiki!
 - [Reboot](Reboot) 重新启动操作系统（root用户）
 - [WebServer](WebServer) 启动HTTP服务器插件
 - [SendMessage](SendMessage) 向微信好友发消息插件
-- [ControMqtt](https://github.com/dingdang-robot/dingdang-contrib/wiki/ControlMqtt) 通过Mqtt协议与其他开发板通讯
+- [ControMqtt](ControlMqtt) 通过Mqtt协议与其他开发板通讯
+- [WOL](WOL) 通过WOL(Wake On Lan)实现语音开机
