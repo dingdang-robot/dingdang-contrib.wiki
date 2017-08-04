@@ -1,6 +1,6 @@
 通过WOL(Wake On Lan)启动电脑，实现语音开机
 
-电脑需事先设置WOL，具体流程可参照[这里](http://www.iplaysoft.com/wol.html)
+电脑需事先设置WOL，具体流程可参照[这里](../WOL)
 
 参考项目：[Python WOL/WakeOnLan/网络唤醒数据包发送工具](http://iplayit.blog.51cto.com/7753603/1576048)
 
