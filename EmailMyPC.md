@@ -1,6 +1,6 @@
 以邮件方式对电脑发送指令(基于[Email My PC](https://github.com/Jackeriss/Email_My_PC))，实现语音操控电脑
 
-建议配合[WOL插件](https://github.com/dingdang-robot/dingdang-contrib/wiki/WOL)使用
+建议配合[WOL插件](WOL)使用
 
 电脑需事先安装并设置[Email My PC](https://jackeriss.github.io/email_my_pc)，感谢[Jackeriss](https://www.jackeriss.com/)
 
