@@ -51,4 +51,4 @@ emailmypc:
 
 ## 已知Bug
 
-- 自定义快捷键和指令均无法使用，疑似Email My PC自身Bug
+- 自定义快捷键及指令均无法使用，疑似Email My PC自身Bug
