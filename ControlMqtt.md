@@ -1,6 +1,13 @@
 # 通过Mqtt协议与其他开发板通讯传递数据。<br>
-注：目前处于开发阶段，难免会有一些BUG，以后功能还会慢慢加。<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;需要paho-mqtt的支持
+注：1.目前处于开发阶段，难免会有一些BUG，以后功能还会慢慢加。<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.需要paho-mqtt的支持<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.原来action.txt应该为action.json，格式为json格式，如下所示<br>
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"开发板一": ["浇水","补光"],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"开发板二": ["环境温度","环境湿度"],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"开发板三": ["土壤湿度"]<br>
+}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.叮当回答的信息需要在下位机生成，也就是说叮当say的内容为其他开发板返回的内容，本程序不会对此内容封装，因为回答有很多很多种类，按照每个人喜欢的形式，比如有人喜欢傲娇的、有人喜欢女王范、有人喜欢抖M的。。。。。。<br>
 
 # 交互实例1：<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- 用户：环境温度<br>
