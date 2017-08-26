@@ -10,3 +10,5 @@ Welcome to the dingdang-contrib wiki!
 - [WOL](WOL) 通过WOL(Wake On Lan)实现语音开机
 - [EmailMyPC](EmailMyPC) 以邮件方式实现语音操控电脑
 - [ToDo](ToDo) 简单的备忘插件
+- [RaspberryPiStatus](RaspberryPiStatus) 简单的树莓派状态查询插件
+- [HeadlineNews](HeadlineNews) 新闻头条播报插件
