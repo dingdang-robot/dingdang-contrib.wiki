@@ -12,3 +12,4 @@ Welcome to the dingdang-contrib wiki!
 - [ToDo](ToDo) 简单的备忘插件
 - [RaspberryPiStatus](RaspberryPiStatus) 简单的树莓派状态查询插件
 - [HeadlineNews](HeadlineNews) 新闻头条播报插件
+- [Direction](Direction) 出行路线规划插件
