@@ -13,3 +13,4 @@ Welcome to the dingdang-contrib wiki!
 - [RaspberryPiStatus](RaspberryPiStatus) 简单的树莓派状态查询插件
 - [HeadlineNews](HeadlineNews) 新闻头条播报插件
 - [Direction](Direction) 出行路线规划插件
+- [BaiduFM](BaiduFM) 百度FM音乐播放插件
