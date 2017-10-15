@@ -33,6 +33,7 @@
 netease_music:
     account: '您的账号' # 只支持手机账户
     password: '您的密码'
+    report: true    # 是否播报即将播放的音乐
 ```
 
 ## 已知问题
