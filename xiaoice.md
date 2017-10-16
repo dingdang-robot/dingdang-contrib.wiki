@@ -2,7 +2,7 @@
 
 先上配置例子：
 
-XIAOICE:
+XIAOICE:<br />
     get_cookie:""
     send_cookie:""
 首先微博必须关注小冰，并与其进行聊天
