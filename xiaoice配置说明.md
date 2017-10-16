@@ -3,7 +3,7 @@
 先上配置例子：
 
 XIAOICE:<br />
-    get_cookie:""<br />
+    &nbsp;&nbsp;&nbsp;&nbsp;get_cookie:""<br />
     send_cookie:""<br />
 首先微博必须关注小冰，并与其进行聊天<br />
 其中get_cookie为登录微博后的cookie，send_cookie为登录微博后访问https://m.weibo.cn/msg/messages?uid=5175429989&page=1该网址的cookie。<br />
