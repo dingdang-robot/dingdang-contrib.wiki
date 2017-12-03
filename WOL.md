@@ -31,4 +31,4 @@ wol:
 - 为什么提示启动成功却并未启动？
   - 电脑需支持网络唤醒并进行[设置](http://www.iplaysoft.com/wol.html)，若确认支持且已设置，请尝试重新安装网卡驱动
 
-相关教程：[【插件使用】如何愉快地让叮当帮你开电脑](http://bbs.hahack.com/forum.php?mod=viewthread&tid=2)
+~相关教程：[【插件使用】如何愉快地让叮当帮你开电脑](http://bbs.hahack.com/forum.php?mod=viewthread&tid=2)~
