@@ -15,4 +15,4 @@ Welcome to the dingdang-contrib wiki!
 - [Direction](Direction) 出行路线规划插件
 - [BaiduFM](BaiduFM) 百度FM音乐播放插件
 - [Dictionary](Dictionary) 成语词典插件
-- [YouDaoFanYi](YouDaoFanYi)有道翻译插件
+- [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
