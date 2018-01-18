@@ -4,7 +4,7 @@ Welcome to the dingdang-contrib wiki!
 - [Weather](weather) 天气查询插件
 - [SpeakIP](SpeakIP) 播报主机IP地址插件
 - [Reboot](Reboot) 重新启动操作系统（root用户）
-- [WebServer](WebServer) 启动HTTP服务器插件
+- [WebServer](WebServer) 启动HTTP# ## ### 服务器插件
 - [SendMessage](SendMessage) 向微信好友发消息插件
 - [ControMqtt](ControlMqtt) 通过Mqtt协议与其他开发板通讯
 - [WOL](WOL) 通过WOL(Wake On Lan)实现语音开机
@@ -16,3 +16,4 @@ Welcome to the dingdang-contrib wiki!
 - [BaiduFM](BaiduFM) 百度FM音乐播放插件
 - [Dictionary](Dictionary) 成语词典插件
 - [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
+- [WeiboHot](WeiboHot) 微博实时热门查询插件
