@@ -17,3 +17,4 @@ Welcome to the dingdang-contrib wiki!
 - [Dictionary](Dictionary) 成语词典插件
 - [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
 - [WeiboHot](WeiboHot) 微博实时热门查询插件
+- [Halt](Halt) 关闭操作系统插件（root用户）
