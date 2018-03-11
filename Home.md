@@ -16,5 +16,5 @@ Welcome to the dingdang-contrib wiki!
 - [BaiduFM](BaiduFM) 百度FM音乐播放插件
 - [Dictionary](Dictionary) 成语词典插件
 - [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
-- [WeiboHot](WeiboHot) 微博实时热门查询插件
+- [WeiboHot](WeiboHot) <del>微博实时热门查询插件</del> （已下架）
 - [Halt](Halt) 关闭操作系统插件（root用户）
