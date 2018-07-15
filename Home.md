@@ -18,3 +18,4 @@ Welcome to the dingdang-contrib wiki!
 - [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
 - [WeiboHot](WeiboHot) <del>微博实时热门查询插件</del> （已下架）
 - [Halt](Halt) 关闭操作系统插件（root用户）
+- [DHT11](dht11) DHT11插件
