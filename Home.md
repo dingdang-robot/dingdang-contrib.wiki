@@ -19,3 +19,5 @@ Welcome to the dingdang-contrib wiki!
 - [WeiboHot](WeiboHot) <del>微博实时热门查询插件</del> （已下架）
 - [Halt](Halt) 关闭操作系统插件（root用户）
 - [DHT11](dht11) DHT11插件
+- [RoadCondition](RoadCondition) 路况查询插件
+- [Lamp](lamp) 台灯控制插件
